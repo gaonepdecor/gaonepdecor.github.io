@@ -4,148 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Liên hệ - Gạo Nếp Decor</title>
-  <style>
-    :root {
-      --background: #f7f4ef;
-      --surface: #ffffff;
-      --text: #25211e;
-      --muted: #82796f;
-      --accent: #a86f47;
-      --line: #e8e1d8;
-    }
-
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      background: var(--background);
-      color: var(--text);
-      font-family: Arial, Helvetica, sans-serif;
-    }
-
-    .container {
-      width: min(1180px, calc(100% - 32px));
-      margin: 0 auto;
-    }
-
-    header {
-      background: var(--surface);
-      border-bottom: 1px solid var(--line);
-    }
-
-    .header-inner {
-      height: 78px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-    }
-
-    .brand {
-      color: var(--text);
-      text-decoration: none;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 28px;
-      font-weight: 700;
-    }
-
-    .nav {
-      display: flex;
-      gap: 22px;
-    }
-
-    .nav a {
-      color: var(--muted);
-      text-decoration: none;
-      font-size: 14px;
-    }
-
-    .nav a:hover,
-    .nav a.active { color: var(--accent); }
-
-    main { padding: 42px 0 56px; }
-
-    h1 {
-      margin: 0 0 28px;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(28px, 4vw, 42px);
-    }
-
-    .contact-info {
-      max-width: 720px;
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      padding: 28px;
-    }
-
-    .contact-info h2 {
-      margin: 0 0 18px;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 22px;
-    }
-
-    .info-item {
-      margin: 0;
-      padding: 14px 0;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .info-item:last-child { border-bottom: 0; }
-
-    .info-item strong {
-      display: block;
-      margin-bottom: 5px;
-      font-size: 13px;
-    }
-
-    .info-item span {
-      color: var(--muted);
-      line-height: 1.5;
-    }
-
-    @media (max-width: 650px) {
-      .container { width: min(100% - 20px, 1180px); }
-      .header-inner { height: 68px; }
-      .brand { font-size: 22px; }
-      .nav a:not(.active) { display: none; }
-      main { padding-top: 28px; }
-      .contact-info { padding: 20px; }
-    }
-
-    footer {
-      border-top: 1px solid var(--line);
-      background: var(--surface);
-    }
-
-    .footer-inner {
-      min-height: 88px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .footer-inner p { margin: 0; }
-
-    @media (max-width: 650px) {
-      .footer-inner {
-        min-height: 104px;
-        align-items: flex-start;
-        justify-content: center;
-        flex-direction: column;
-        gap: 8px;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header>
     <div class="container header-inner">
       <a class="brand" href="index.html">Gạo Nếp Decor</a>
-      <nav class="nav" aria-label="Danh mục">
+      <nav class="nav nav-contact" aria-label="Danh mục">
         <a href="index.html">Trang chủ</a>
         <a href="index.html">Sản phẩm</a>
         <a class="active" href="contact.html">Liên hệ</a>
@@ -155,7 +20,7 @@
 
   <main>
     <div class="container">
-      <h1>Liên hệ với chúng tôi</h1>
+      <h1 class="contact-title">Liên hệ với chúng tôi</h1>
 
       <aside class="contact-info">
         <h2>Thông tin liên hệ</h2>
@@ -169,7 +34,7 @@
         </p>
         <p class="info-item">
           <strong>Địa chỉ</strong>
-          <span>Mút Xốp Thiên Diễm, 14 Nguyễn Ái Quốc, Long Bình, Đồng Nai (Công Viên 30/4)</span>
+          <span>Gạo Nếp Decor (Mút Xốp Thiên Diễm), 14 Nguyễn Ái Quốc, Long Bình, Đồng Nai (Công Viên 30/4)</span>
         </p>
         <p class="info-item">
           <strong>Giờ làm việc</strong>

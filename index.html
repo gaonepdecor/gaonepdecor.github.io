@@ -4,193 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Gạo Nếp Decor</title>
-  <style>
-    :root {
-      --background: #f7f4ef;
-      --surface: #ffffff;
-      --text: #25211e;
-      --muted: #82796f;
-      --accent: #a86f47;
-      --line: #e8e1d8;
-    }
-
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      background: var(--background);
-      color: var(--text);
-      font-family: Arial, Helvetica, sans-serif;
-    }
-
-    .container {
-      width: min(1180px, calc(100% - 32px));
-      margin: 0 auto;
-    }
-
-    header {
-      background: var(--surface);
-      border-bottom: 1px solid var(--line);
-    }
-
-    .header-inner {
-      height: 78px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-    }
-
-    .brand {
-      color: var(--text);
-      text-decoration: none;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 28px;
-      font-weight: 700;
-    }
-
-    .nav {
-      display: flex;
-      gap: 22px;
-    }
-
-    .nav a {
-      color: var(--muted);
-      text-decoration: none;
-      font-size: 14px;
-    }
-
-    .nav a:hover { color: var(--accent); }
-
-    main { padding: 42px 0 56px; }
-
-    .section-heading {
-      display: flex;
-      align-items: end;
-      justify-content: space-between;
-      margin-bottom: 24px;
-    }
-
-    h1 {
-      margin: 0;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(28px, 4vw, 42px);
-    }
-
-    .section-heading p {
-      margin: 0 0 4px;
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .product-grid {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 18px;
-    }
-
-    .product-card {
-      overflow: hidden;
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      text-decoration: none;
-      color: inherit;
-      transition: transform .2s ease, box-shadow .2s ease;
-    }
-
-    .product-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 10px 24px rgba(72, 57, 44, .10);
-    }
-
-    .image-wrap {
-      position: relative;
-      aspect-ratio: 4 / 5;
-      overflow: hidden;
-      background: #eee8df;
-    }
-
-    .image-wrap img {
-      width: 100%;
-      height: 100%;
-      display: block;
-      object-fit: cover;
-      transition: transform .35s ease;
-    }
-
-    .product-card:hover img { transform: scale(1.025); }
-
-    .card-info {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 14px;
-    }
-
-    .card-info h2 {
-      margin: 0;
-      font-size: 15px;
-      line-height: 1.35;
-    }
-
-    .arrow {
-      flex: 0 0 auto;
-      width: 28px;
-      height: 28px;
-      display: grid;
-      place-items: center;
-      border: 1px solid var(--line);
-      border-radius: 50%;
-      color: var(--accent);
-    }
-
-    @media (max-width: 900px) {
-      .product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-    }
-
-    @media (max-width: 650px) {
-      .container { width: min(100% - 20px, 1180px); }
-      .header-inner { height: 68px; }
-      .brand { font-size: 22px; }
-      .nav a:not(:first-child) { display: none; }
-      main { padding-top: 28px; }
-      .section-heading { align-items: start; }
-      .section-heading p { display: none; }
-      .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-      .card-info { padding: 10px; }
-      .card-info h2 { font-size: 13px; }
-      .arrow { display: none; }
-    }
-
-    footer {
-      border-top: 1px solid var(--line);
-      background: var(--surface);
-    }
-
-    .footer-inner {
-      min-height: 88px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .footer-inner p { margin: 0; }
-
-    @media (max-width: 650px) {
-      .footer-inner {
-        min-height: 104px;
-        align-items: flex-start;
-        justify-content: center;
-        flex-direction: column;
-        gap: 8px;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header>
@@ -212,6 +26,13 @@
       </div>
 
       <section class="product-grid" aria-label="Danh sách sản phẩm">
+        <a class="product-card" href="#">
+          <div class="image-wrap">
+            <img src="./Images/yeti.jpg" alt="Linh Vật Yeti">
+          </div>
+          <div class="card-info"><h2>Linh Vật Yeti</h2><span class="arrow">›</span></div>
+        </a>
+
         <a class="product-card" href="#">
           <div class="image-wrap">
             <img src="https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=800&q=85" alt="Cây thông Noel được trang trí">
@@ -242,20 +63,6 @@
 
         <a class="product-card" href="#">
           <div class="image-wrap">
-            <img src="https://images.unsplash.com/photo-1576919228236-a097c32a5cd4?auto=format&fit=crop&w=800&q=85" alt="Bàn trang trí Giáng sinh">
-          </div>
-          <div class="card-info"><h2>Trang trí bàn Noel</h2><span class="arrow">›</span></div>
-        </a>
-
-        <a class="product-card" href="#">
-          <div class="image-wrap">
-            <img src="https://images.unsplash.com/photo-1576919228236-a097c32a5cd4?auto=format&fit=crop&w=800&q=85&sat=-10" alt="Đồ trang trí Noel">
-          </div>
-          <div class="card-info"><h2>Hộp quà Noel</h2><span class="arrow">›</span></div>
-        </a>
-
-        <a class="product-card" href="#">
-          <div class="image-wrap">
             <img src="https://images.unsplash.com/photo-1545048702-79362596cdc9?auto=format&fit=crop&w=800&q=85" alt="Đèn trang trí Giáng sinh">
           </div>
           <div class="card-info"><h2>Đèn Noel lung linh</h2><span class="arrow">›</span></div>
@@ -272,7 +79,8 @@
   </main>
   <footer>
     <div class="container footer-inner">
-      <p>Địa chỉ: Mút Xốp Thiên Diễm, 14 Nguyễn Ái Quốc, Long Bình, Đồng Nai (Công Viên 30/4)</p>
+      <p>Gạo Nếp Decor (Mút Xốp Thiên Diễm)</p>
+      <p>Địa Chỉ: 14 Nguyễn Ái Quốc, Long Bình, Đồng Nai (Công Viên 30/4)</p>
       <p>Số điện thoại: 0974654412</p>
     </div>
   </footer>
