@@ -1,0 +1,133 @@
+[
+  {
+    "id": "yeti",
+    "name": "Linh Vật Yeti",
+    "category": "Linh vật",
+    "price": "Liên hệ để báo giá",
+    "type": "Linh vật trang trí",
+    "size": "1.8m x 1.0m x 0.8m (cao x rộng x sâu)",
+    "material": "Mút xốp, vật liệu trang trí",
+    "color": "Trắng phối phụ kiện",
+    "use": "Trang trí cửa hàng, sự kiện và không gian lễ hội",
+    "care": "Tránh va đập mạnh, lau bụi bằng khăn mềm",
+    "brand": "Gạo Nếp Decor",
+    "description": "Mô hình linh vật Yeti được thiết kế bắt mắt, phù hợp làm điểm nhấn cho gian hàng, khu vui chơi và không gian trang trí.",
+    "thumbnail": "./Images/Yeti/yeti.webp",
+    "images": [
+      "./Images/Yeti/yeti.webp",
+      "./Images/Yeti/yeti2.webp",
+      "./Images/Yeti/yeti3.webp",
+      "./Images/Yeti/yeti4.webp",
+      "./Images/Yeti/yeti5.webp"
+    ]
+  },
+  {
+    "id": "cay-thong",
+    "name": "Cây thông Noel trang trí",
+    "category": "Cây thông",
+    "price": "Liên hệ để báo giá",
+    "type": "Trang trí Giáng sinh",
+    "size": "Tùy theo mẫu và không gian",
+    "material": "Cành nhân tạo, mút xốp, phụ kiện trang trí",
+    "color": "Xanh lá, đỏ, vàng",
+    "use": "Trang trí sảnh, cửa hàng, văn phòng và gia đình",
+    "care": "Lưu kho khô ráo, tránh va đập và ẩm mốc",
+    "brand": "Gạo Nếp Decor",
+    "description": "Cây thông được trang trí theo chủ đề, tạo không khí lễ hội ấm áp và nổi bật cho mọi không gian.",
+    "thumbnail": "https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=800&q=85",
+    "images": [
+      "https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=1200&q=85"
+    ]
+  },
+  {
+    "id": "set-qua",
+    "name": "Set quà trang trí Noel",
+    "category": "Phụ kiện",
+    "price": "Liên hệ để báo giá",
+    "type": "Set phụ kiện trang trí",
+    "size": "Tùy theo set",
+    "material": "Hộp quà, ruy băng và phụ kiện trang trí",
+    "color": "Đỏ, xanh lá, vàng",
+    "use": "Trang trí cửa kính, quầy lễ tân và khu vực check-in",
+    "care": "Giữ nơi khô ráo, tránh nén và biến dạng",
+    "brand": "Gạo Nếp Decor",
+    "description": "Set trang trí với nhiều chi tiết đồng bộ, dễ bố trí và phù hợp cho các không gian lễ hội.",
+    "thumbnail": "https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=800&q=85",
+    "images": [
+      "https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=1200&q=85"
+    ]
+  },
+  {
+    "id": "trang-tri-co-dien",
+    "name": "Trang trí Noel cổ điển",
+    "category": "Trang trí chủ đề",
+    "price": "Liên hệ để báo giá",
+    "type": "Decor theo chủ đề",
+    "size": "Thiết kế theo diện tích",
+    "material": "Mút xốp, ruy băng, phụ kiện Noel",
+    "color": "Đỏ đô, xanh lá, vàng kim",
+    "use": "Trang trí nội thất, cửa hàng và khu vực sự kiện",
+    "care": "Lau sạch khi cần, bảo quản tránh nắng và nước",
+    "brand": "Gạo Nếp Decor",
+    "description": "Thiết kế cổ điển với gam màu truyền thống, mang lại vẻ sang trọng và quen thuộc cho mùa Giáng sinh.",
+    "thumbnail": "https://images.unsplash.com/photo-1482517967863-00e15c9b44be?auto=format&fit=crop&w=800&q=85",
+    "images": [
+      "https://images.unsplash.com/photo-1482517967863-00e15c9b44be?auto=format&fit=crop&w=1200&q=85"
+    ]
+  },
+  {
+    "id": "vong-nguyet-que",
+    "name": "Vòng nguyệt quế Noel",
+    "category": "Phụ kiện",
+    "price": "Liên hệ để báo giá",
+    "type": "Vòng trang trí cửa",
+    "size": "Tùy chỉnh theo kích thước cửa",
+    "material": "Cành lá nhân tạo, nơ và phụ kiện",
+    "color": "Xanh lá, đỏ",
+    "use": "Trang trí cửa chính, cửa hàng và tường",
+    "care": "Tránh nước và nơi có ánh nắng trực tiếp",
+    "brand": "Gạo Nếp Decor",
+    "description": "Vòng nguyệt quế trang trí nổi bật, có thể tùy chỉnh kích thước và phụ kiện theo không gian.",
+    "thumbnail": "https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=800&q=85",
+    "images": [
+      "https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=1200&q=85"
+    ]
+  },
+  {
+    "id": "den-noel",
+    "name": "Đèn Noel lung linh",
+    "category": "Đèn trang trí",
+    "price": "Liên hệ để báo giá",
+    "type": "Đèn trang trí",
+    "size": "Dải đèn theo yêu cầu",
+    "material": "Dây đèn LED và phụ kiện",
+    "color": "Vàng, đỏ, xanh",
+    "use": "Trang trí cây, cửa kính, sân khấu và không gian ngoài trời",
+    "care": "Tắt điện khi không sử dụng, tránh ướt mạch điện",
+    "brand": "Gạo Nếp Decor",
+    "description": "Dây đèn lung linh giúp không gian trở nên nổi bật và rực rỡ trong mùa lễ hội.",
+    "thumbnail": "https://images.unsplash.com/photo-1545048702-79362596cdc9?auto=format&fit=crop&w=800&q=85",
+    "images": [
+      "https://images.unsplash.com/photo-1545048702-79362596cdc9?auto=format&fit=crop&w=1200&q=85"
+    ]
+  },
+  {
+    "id": "combo-trang-tri",
+    "name": "Combo trang trí Giáng sinh",
+    "category": "Combo trọn gói",
+    "price": "Liên hệ để báo giá",
+    "type": "Bộ trang trí trọn gói",
+    "size": "Thiết kế theo diện tích",
+    "material": "Mút xốp, cành lá, hộp quà và phụ kiện",
+    "color": "Theo chủ đề khách chọn",
+    "use": "Trang trí cửa hàng, khu check-in và sự kiện",
+    "care": "Bảo quản khô ráo sau khi tháo dỡ",
+    "brand": "Gạo Nếp Decor",
+    "description": "Bộ combo đồng bộ các sản phẩm trang trí, phù hợp cho khách hàng cần làm mới nhanh và thống nhất một chủ đề.",
+    "thumbnail": "https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=800&q=85&sat=-20",
+    "images": [
+      "https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=1200&q=85"
+    ]
+  }
+]

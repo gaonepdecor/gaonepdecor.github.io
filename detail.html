@@ -4,12 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Chi tiết sản phẩm - Gạo Nếp Decor</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="android-chrome-192x192.png">
+  <link rel="apple-touch-icon" href="android-chrome-192x192.png">
+  <link rel="stylesheet" href="style/styles.css">
 </head>
 <body>
   <header>
     <div class="container header-inner">
-      <a class="brand" href="index.html">Gạo Nếp Decor</a>
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="android-chrome-192x192.png" alt="Logo Gạo Nếp Decor" width="38" height="38">
+        <span>Gạo Nếp Decor</span>
+      </a>
       <nav class="nav" aria-label="Danh mục">
         <a href="index.html">Trang chủ</a>
         <a class="active" href="index.html">Sản phẩm</a>
@@ -28,7 +33,7 @@
 
       <div class="detail-layout">
         <section class="product-presentation" aria-label="Hình ảnh trình bày sản phẩm">
-          <img class="main-image" id="main-image" src="./Images/Yeti/yeti.webp" alt="">
+          <img class="main-image" id="main-image" alt="">
           <div class="thumbnail-list" id="thumbnail-list" aria-label="Chọn ảnh sản phẩm"></div>
         </section>
 
@@ -60,147 +65,16 @@
       <p>Gạo Nếp Decor (Mút Xốp Thiên Diễm)</p>
       <p>Địa Chỉ: 14 Nguyễn Ái Quốc, Long Bình, Đồng Nai (Công Viên 30/4)</p>
       <p>Số điện thoại: 0974654412</p>
+      <!-- TODO: Thay href bằng link Fanpage Facebook thực tế của shop -->
+      <a class="fb-button" href="https://www.facebook.com/profile.php?id=61597371293034" target="_blank" rel="noopener noreferrer" aria-label="Theo dõi Gạo Nếp Decor trên Facebook">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99C18.34 21.12 22 16.99 22 12z"/>
+        </svg>
+        <span>Facebook Page</span>
+      </a>
     </div>
   </footer>
 
-  <script>
-    const products = {
-      "yeti": {
-        name: "Linh Vật Yeti",
-        type: "Linh vật trang trí",
-        size: "1.8m x 1.0m x 0.8m (cao x rộng x sâu)",
-        material: "Mút xốp, vật liệu trang trí",
-        color: "Trắng phối phụ kiện",
-        use: "Trang trí cửa hàng, sự kiện và không gian lễ hội",
-        care: "Tránh va đập mạnh, lau bụi bằng khăn mềm",
-        brand: "Gạo Nếp Decor",
-        description: "Mô hình linh vật Yeti được thiết kế bắt mắt, phù hợp làm điểm nhấn cho gian hàng, khu vui chơi và không gian trang trí.",
-        images: [
-          "./Images/Yeti/yeti.webp",
-          "./Images/Yeti/yeti2.webp",
-          "./Images/Yeti/yeti3.webp",
-          "./Images/Yeti/yeti4.webp",
-          "./Images/Yeti/yeti5.webp"
-        ]
-      },
-      "cay-thong": {
-        name: "Cây thông Noel trang trí",
-        type: "Trang trí Giáng sinh",
-        size: "Tùy theo mẫu và không gian",
-        material: "Cành nhân tạo, mút xốp, phụ kiện trang trí",
-        color: "Xanh lá, đỏ, vàng",
-        use: "Trang trí sảnh, cửa hàng, văn phòng và gia đình",
-        care: "Lưu kho khô ráo, tránh va đập và ẩm mốc",
-        brand: "Gạo Nếp Decor",
-        description: "Cây thông được trang trí theo chủ đề, tạo không khí lễ hội ấm áp và nổi bật cho mọi không gian.",
-        images: [
-          "https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=1200&q=85",
-          "https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=1200&q=85"
-        ]
-      },
-      "set-qua": {
-        name: "Set quà trang trí Noel",
-        type: "Set phụ kiện trang trí",
-        size: "Tùy theo set",
-        material: "Hộp quà, ruy băng và phụ kiện trang trí",
-        color: "Đỏ, xanh lá, vàng",
-        use: "Trang trí cửa kính, quầy lễ tân và khu vực check-in",
-        care: "Giữ nơi khô ráo, tránh nén và biến dạng",
-        brand: "Gạo Nếp Decor",
-        description: "Set trang trí với nhiều chi tiết đồng bộ, dễ bố trí và phù hợp cho các không gian lễ hội.",
-        images: ["https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=1200&q=85"]
-      },
-      "trang-tri-co-dien": {
-        name: "Trang trí Noel cổ điển",
-        type: "Decor theo chủ đề",
-        size: "Thiết kế theo diện tích",
-        material: "Mút xốp, ruy băng, phụ kiện Noel",
-        color: "Đỏ đô, xanh lá, vàng kim",
-        use: "Trang trí nội thất, cửa hàng và khu vực sự kiện",
-        care: "Lau sạch khi cần, bảo quản tránh nắng và nước",
-        brand: "Gạo Nếp Decor",
-        description: "Thiết kế cổ điển với gam màu truyền thống, mang lại vẻ sang trọng và quen thuộc cho mùa Giáng sinh.",
-        images: ["https://images.unsplash.com/photo-1482517967863-00e15c9b44be?auto=format&fit=crop&w=1200&q=85"]
-      },
-      "vong-nguyet-que": {
-        name: "Vòng nguyệt quế Noel",
-        type: "Vòng trang trí cửa",
-        size: "Tùy chỉnh theo kích thước cửa",
-        material: "Cành lá nhân tạo, nơ và phụ kiện",
-        color: "Xanh lá, đỏ",
-        use: "Trang trí cửa chính, cửa hàng và tường",
-        care: "Tránh nước và nơi có ánh nắng trực tiếp",
-        brand: "Gạo Nếp Decor",
-        description: "Vòng nguyệt quế trang trí nổi bật, có thể tùy chỉnh kích thước và phụ kiện theo không gian.",
-        images: ["https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=1200&q=85"]
-      },
-      "den-noel": {
-        name: "Đèn Noel lung linh",
-        type: "Đèn trang trí",
-        size: "Dải đèn theo yêu cầu",
-        material: "Dây đèn LED và phụ kiện",
-        color: "Vàng, đỏ, xanh",
-        use: "Trang trí cây, cửa kính, sân khấu và không gian ngoài trời",
-        care: "Tắt điện khi không sử dụng, tránh ướt mạch điện",
-        brand: "Gạo Nếp Decor",
-        description: "Dây đèn lung linh giúp không gian trở nên nổi bật và rực rỡ trong mùa lễ hội.",
-        images: ["https://images.unsplash.com/photo-1545048702-79362596cdc9?auto=format&fit=crop&w=1200&q=85"]
-      },
-      "combo-trang-tri": {
-        name: "Combo trang trí Giáng sinh",
-        type: "Bộ trang trí trọn gói",
-        size: "Thiết kế theo diện tích",
-        material: "Mút xốp, cành lá, hộp quà và phụ kiện",
-        color: "Theo chủ đề khách chọn",
-        use: "Trang trí cửa hàng, khu check-in và sự kiện",
-        care: "Bảo quản khô ráo sau khi tháo dỡ",
-        brand: "Gạo Nếp Decor",
-        description: "Bộ combo đồng bộ các sản phẩm trang trí, phù hợp cho khách hàng cần làm mới nhanh và thống nhất một chủ đề.",
-        images: ["https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=1200&q=85"]
-      }
-    };
-
-    const params = new URLSearchParams(window.location.search);
-    const product = products[params.get("id")] || products["yeti"];
-
-    document.title = `${product.name} - Gạo Nếp Decor`;
-    document.getElementById("product-name").textContent = product.name;
-    document.getElementById("breadcrumb-name").textContent = product.name;
-    document.getElementById("main-image").src = product.images[0];
-    document.getElementById("main-image").alt = product.name;
-    document.getElementById("spec-type").textContent = product.type;
-    document.getElementById("spec-size").textContent = product.size;
-    document.getElementById("spec-material").textContent = product.material;
-    document.getElementById("spec-color").textContent = product.color;
-    document.getElementById("spec-use").textContent = product.use;
-    document.getElementById("spec-care").textContent = product.care;
-    document.getElementById("spec-brand").textContent = product.brand;
-    document.getElementById("product-description").textContent = product.description;
-
-    const thumbnails = document.getElementById("thumbnail-list");
-    const galleryImages = product.images.length > 1
-      ? product.images
-      : [product.images[0], product.images[0], product.images[0], product.images[0], product.images[0]];
-
-    galleryImages.forEach((image, index) => {
-      const button = document.createElement("button");
-      button.type = "button";
-      button.className = "thumbnail-button" + (index === 0 ? " active" : "");
-      button.setAttribute("aria-label", `Xem hình ${index + 1}`);
-
-      const thumbnail = document.createElement("img");
-      thumbnail.src = image;
-      thumbnail.alt = `${product.name} - hình ${index + 1}`;
-      button.appendChild(thumbnail);
-
-      button.addEventListener("click", () => {
-        document.getElementById("main-image").src = image;
-        document.querySelectorAll(".thumbnail-button").forEach(item => item.classList.remove("active"));
-        button.classList.add("active");
-      });
-
-      thumbnails.appendChild(button);
-    });
-  </script>
+  <script src="script/detail.js"></script>
 </body>
 </html>
